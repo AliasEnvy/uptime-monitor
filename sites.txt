@@ -1,3 +1,4 @@
+# Add URLs to monitor (one per line)
+# Examples:
 https://google.com
 https://github.com
-https://python.org
