@@ -113,7 +113,7 @@ def run_monitor():
     print("Uptime Monitor Started")
     print("="*80)
     print(f"Monitoring {len(sites)} sites")
-    print(f"Check interval: {CHECK_INTERVAL}s")
+    print(f"Check interval (seconds): {CHECK_INTERVAL}s")
     print(f"Timeout: {TIMEOUT}s")
     print("="*80)
     print()
