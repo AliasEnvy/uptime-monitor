@@ -82,3 +82,11 @@ Downtime is logged to `downtime.log`:
 ## License
 
 MIT
+
+## Contributing
+
+Feel free to open issues or submit pull requests with improvements.
+
+## Acknowledgments
+
+Built while learning DevOps and monitoring practices. Inspired by tools like Uptime Robot and Pingdom.
