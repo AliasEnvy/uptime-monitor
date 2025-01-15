@@ -3,7 +3,7 @@ Configuration for uptime monitor
 """
 
 # Check interval in seconds
-CHECK_INTERVAL = 30
+CHECK_INTERVAL = 60
 
 # Request timeout in seconds
 TIMEOUT = 5
