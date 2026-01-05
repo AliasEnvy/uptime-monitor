@@ -4,10 +4,12 @@ from datetime import datetime
 
 def check_site(url):
     try:
+        start = time.time()
         r = requests.get(url, timeout=5)
-        return r.status_code == 200
+        elapsed = time.time() - start
+        return r.status_code == 200, elapsed
     except:
-        return False
+        return False, 0
 
 def main():
     with open('sites.txt', 'r') as f:
@@ -17,11 +19,11 @@ def main():
     
     while True:
         for site in sites:
-            status = check_site(site)
+            status, response_time = check_site(site)
             timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
             
             if status:
-                print(f"[{timestamp}] {site} - UP")
+                print(f"[{timestamp}] {site} - UP ({response_time:.2f}s)")
             else:
                 print(f"[{timestamp}] {site} - DOWN")
                 with open('downtime.log', 'a') as f:
